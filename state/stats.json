@@ -4,7 +4,7 @@
   "2026-11-16",
   "2026-11-22"
  ],
- "started": "2026-11-24T22:59:19",
+ "started": "2026-11-24T23:18:19",
  "preferences": {
   "liked": 0,
   "disliked": 0,
@@ -16,20 +16,20 @@
  },
  "stage_seconds": {
   "taste": 0.0,
-  "papers": 336.2,
-  "buzz": 48.3,
-  "buzz_discover": 13.3,
-  "wider": 15.6,
-  "trials": 0.2,
-  "catchup": 2.0,
-  "tools": 14.5,
-  "opportunities": 45.5,
+  "papers": 338.1,
+  "buzz": 44.9,
+  "buzz_discover": 40.8,
+  "wider": 16.3,
+  "trials": 0.1,
+  "catchup": 1.9,
+  "tools": 15.2,
+  "opportunities": 42.6,
   "summarise": 0.0,
   "opportunities_finalise": 0.0,
-  "archive": 0.3
+  "archive": 0.2
  },
  "taste_terms": {
-  "papers": 326,
+  "papers": 328,
   "ignored_generic": []
  },
  "rerank": {
@@ -43,7 +43,7 @@
   "sources": {
    "pubmed": {
     "hits": 1425,
-    "seconds": 38.1,
+    "seconds": 40.2,
     "queries": 44,
     "query_errors": [],
     "per_group": {
@@ -94,9 +94,9 @@
     }
    },
    "europepmc": {
-    "hits": 610,
-    "seconds": 308.1,
-    "queries": 20,
+    "hits": 1005,
+    "seconds": 312.0,
+    "queries": 27,
     "query_errors": [],
     "per_group": {
      "psychedelic_imaging": 5,
@@ -118,15 +118,15 @@
      "mri_methods": 80,
      "ketamine_rapid": 76,
      "stimulants": 68,
-     "cannabis": 103
+     "cannabis": 103,
+     "serotonin_pet": 6,
+     "plasticity": 53,
+     "psychopharm_general": 182,
+     "pharmaco_imaging_other": 22,
+     "preclinical_psychiatry": 159,
+     "psychiatry_bio_human": 267
     },
     "skipped_slow": [
-     "serotonin_pet",
-     "plasticity",
-     "psychopharm_general",
-     "pharmaco_imaging_other",
-     "preclinical_psychiatry",
-     "psychiatry_bio_human",
      "psychiatry_imaging",
      "addiction_imaging",
      "biopsych_top",
@@ -147,7 +147,7 @@
    },
    "openalex": {
     "hits": 955,
-    "seconds": 32.4,
+    "seconds": 32.1,
     "queries": 21,
     "query_errors": [],
     "per_group": {
@@ -177,7 +177,7 @@
    },
    "biorxiv": {
     "hits": 230,
-    "seconds": 15.1,
+    "seconds": 17.7,
     "per_category": {
      "neuroscience": 210,
      "pharmacology_and_toxicology": 20
@@ -187,7 +187,7 @@
    },
    "medrxiv": {
     "hits": 57,
-    "seconds": 2.8,
+    "seconds": 3.2,
     "per_category": {
      "psychiatry_and_clinical_psychology": 14,
      "neurology": 29,
@@ -199,22 +199,22 @@
    },
    "arxiv": {
     "hits": 74,
-    "seconds": 7.1,
+    "seconds": 6.1,
     "per_category": {
      "q-bio.NC": 49,
      "q-bio.QM": 25
     }
    }
   },
-  "raw_hits": 3351,
-  "after_merge": 2758,
+  "raw_hits": 3746,
+  "after_merge": 2967,
   "dropped": {
    "already_shown": 42,
    "errata": 10,
    "outside_window": 0,
    "bulk_below_threshold": 261
   },
-  "scored_pool": 2445,
+  "scored_pool": 2654,
   "selected": 25,
   "tool_papers": 4,
   "skipped_too_similar": 0,
@@ -229,7 +229,7 @@
    "wider": 0,
    "tools": 0
   },
-  "seconds": 336.1,
+  "seconds": 338.0,
   "claude_moves": {
    "in": [
     "Longitudinal Voxel-Guided Morphometry as a Biomarker of Ketamine Response in Major Depress",
@@ -237,9 +237,9 @@
     "Interoceptive aberrations in major depressive disorder: Neural mechanisms, clinical correl"
    ],
    "out": [
-    "Potensi Interaksi Senyawa Fenolik Ocimum basilicum dengan Reseptor 5-HT2A: Kajian Molecula",
+    "Embodied presence within a digital frame: a reflexive cross-case analysis of two Chinese w",
     "Difference in Patterns of Polysubstance Use Between Adults With Primary Cocaine Versus Met",
-    "Embodied presence within a digital frame: a reflexive cross-case analysis of two Chinese w"
+    "Potensi Interaksi Senyawa Fenolik Ocimum basilicum dengan Reseptor 5-HT2A: Kajian Molecula"
    ]
   }
  },
@@ -285,27 +285,26 @@
   "watched": 50,
   "fetched": 48,
   "fetch_failed": [],
-  "changed": 1,
+  "changed": 0,
   "new": 2,
   "hidden_ineligible": 0,
   "ukri": 1
  },
  "llm": {
   "skipped": "no ANTHROPIC_API_KEY",
-  "items": 6
+  "items": 5
  },
  "cards": {
   "catchup": 2,
-  "conference": 1,
   "funding": 1,
   "paper": 30,
   "tool_paper": 5,
   "tool_repo": 1,
   "trial": 1
  },
- "finished": "2026-11-24T23:07:15",
+ "finished": "2026-11-24T23:26:39",
  "health": [
-  "europepmc was slow, so 22 lower-priority searches were skipped (PubMed and OpenAlex cover most of the same papers)"
+  "europepmc was slow, so 16 lower-priority searches were skipped (PubMed and OpenAlex cover most of the same papers)"
  ],
  "alerts": [
   "No Claude API key is set, so cards show scripted summaries. Add the PSYCHOPAL_2027 secret on GitHub."
