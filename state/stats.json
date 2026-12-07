@@ -1,11 +1,10 @@
 {
- "week": "2026-W48",
+ "week": "2026-W49",
  "window": [
-  "2026-11-02",
-  "2026-11-29"
+  "2026-11-30",
+  "2026-12-06"
  ],
- "started": "2026-11-30T06:28:54",
- "period_scale": 4.0,
+ "started": "2026-12-07T06:29:10",
  "preferences": {
   "liked": 0,
   "disliked": 0,
@@ -17,20 +16,20 @@
  },
  "stage_seconds": {
   "taste": 0.0,
-  "papers": 375.1,
-  "buzz": 57.4,
-  "buzz_discover": 41.8,
-  "wider": 18.6,
+  "papers": 362.2,
+  "buzz": 47.7,
+  "buzz_discover": 14.8,
+  "wider": 16.9,
   "trials": 0.1,
-  "catchup": 1.2,
-  "tools": 13.7,
-  "opportunities": 29.0,
+  "catchup": 0.7,
+  "tools": 14.9,
+  "opportunities": 35.3,
   "summarise": 0.1,
   "opportunities_finalise": 0.0,
-  "archive": 0.3
+  "archive": 0.4
  },
  "taste_terms": {
-  "papers": 979,
+  "papers": 375,
   "ignored_generic": []
  },
  "rerank": {
@@ -38,83 +37,83 @@
  },
  "papers": {
   "window": [
-   "2026-11-02",
-   "2026-11-29"
+   "2026-11-30",
+   "2026-12-06"
   ],
   "sources": {
    "pubmed": {
-    "hits": 4661,
-    "seconds": 63.5,
+    "hits": 1550,
+    "seconds": 34.0,
     "queries": 44,
     "query_errors": [],
     "per_group": {
-     "psychedelic_imaging": 14,
-     "psychedelic_any": 196,
-     "psychedelic_clinical": 112,
-     "preclinical_psychedelic": 39,
-     "psychedelic_experience": 144,
-     "receptor_pharmacology": 15,
-     "psychedelic_pk_chem": 61,
-     "tryptamine_comp_chem": 22,
-     "own_centre": 7,
-     "altered_states_nondrug": 16,
-     "pet_methods": 31,
-     "eeg_meg_methods": 213,
-     "neuroimaging_methods": 424,
-     "brain_stimulation": 309,
-     "tms_eeg": 24,
-     "plasticity_imaging": 51,
-     "mri_methods": 323,
-     "ketamine_rapid": 236,
-     "stimulants": 248,
-     "cannabis": 438,
-     "serotonin_pet": 7,
-     "plasticity": 165,
-     "psychopharm_general": 485,
-     "pharmaco_imaging_other": 106,
-     "preclinical_psychiatry": 539,
-     "psychiatry_bio_human": 779,
-     "psychiatry_imaging": 133,
-     "addiction_imaging": 83,
-     "biopsych_top": 241,
-     "eeg_dynamics": 151,
-     "info_theory_dynamics": 163,
-     "travelling_waves": 5,
-     "aperiodic_waveform": 25,
-     "consciousness_dynamics": 170,
-     "comp_modelling": 7,
-     "dcm_wholebrain": 10,
-     "comp_psychiatry": 81,
-     "receptor_maps": 95,
-     "brain_body": 214,
-     "interoception_psych": 104,
-     "wider_journals": 1118,
-     "tools_papers": 51,
-     "methods_papers": 186,
-     "named_researchers": 13
+     "psychedelic_imaging": 4,
+     "psychedelic_any": 61,
+     "psychedelic_clinical": 31,
+     "preclinical_psychedelic": 14,
+     "psychedelic_experience": 42,
+     "receptor_pharmacology": 5,
+     "psychedelic_pk_chem": 18,
+     "tryptamine_comp_chem": 7,
+     "own_centre": 2,
+     "altered_states_nondrug": 3,
+     "pet_methods": 14,
+     "eeg_meg_methods": 63,
+     "neuroimaging_methods": 86,
+     "brain_stimulation": 83,
+     "tms_eeg": 9,
+     "plasticity_imaging": 14,
+     "mri_methods": 102,
+     "ketamine_rapid": 52,
+     "stimulants": 68,
+     "cannabis": 133,
+     "serotonin_pet": 2,
+     "plasticity": 50,
+     "psychopharm_general": 134,
+     "pharmaco_imaging_other": 31,
+     "preclinical_psychiatry": 166,
+     "psychiatry_bio_human": 233,
+     "psychiatry_imaging": 40,
+     "addiction_imaging": 29,
+     "biopsych_top": 62,
+     "eeg_dynamics": 44,
+     "info_theory_dynamics": 46,
+     "travelling_waves": 1,
+     "aperiodic_waveform": 5,
+     "consciousness_dynamics": 45,
+     "comp_modelling": 2,
+     "dcm_wholebrain": 1,
+     "comp_psychiatry": 18,
+     "receptor_maps": 29,
+     "brain_body": 44,
+     "interoception_psych": 23,
+     "wider_journals": 280,
+     "tools_papers": 16,
+     "methods_papers": 58,
+     "named_researchers": 2
     }
    },
    "europepmc": {
-    "hits": 539,
-    "seconds": 312.6,
-    "queries": 11,
+    "hits": 454,
+    "seconds": 327.9,
+    "queries": 14,
     "query_errors": [],
     "per_group": {
-     "psychedelic_imaging": 62,
-     "psychedelic_any": 539,
-     "psychedelic_clinical": 325,
-     "preclinical_psychedelic": 217,
-     "psychedelic_experience": 440
+     "psychedelic_imaging": 14,
+     "psychedelic_any": 126,
+     "psychedelic_clinical": 77,
+     "preclinical_psychedelic": 46,
+     "psychedelic_experience": 90,
+     "receptor_pharmacology": 6,
+     "psychedelic_pk_chem": 50,
+     "tryptamine_comp_chem": 12,
+     "own_centre": 3,
+     "altered_states_nondrug": 12,
+     "pet_methods": 28,
+     "eeg_meg_methods": 118,
+     "neuroimaging_methods": 205
     },
     "skipped_slow": [
-     "receptor_pharmacology",
-     "psychedelic_pk_chem",
-     "tryptamine_comp_chem",
-     "own_centre",
-     "altered_states_nondrug",
-     "pet_methods",
-     "eeg_meg_methods",
-     "neuroimaging_methods",
      "brain_stimulation",
      "tms_eeg",
      "plasticity_imaging",
@@ -147,155 +146,141 @@
     ]
    },
    "openalex": {
-    "hits": 1270,
-    "seconds": 33.7,
+    "hits": 985,
+    "seconds": 30.8,
     "queries": 21,
     "query_errors": [],
     "per_group": {
-     "psychedelic_imaging": 28,
-     "psychedelic_any": 468,
-     "tryptamine_comp_chem": 31,
-     "pet_methods": 21,
-     "brain_stimulation": 582,
-     "tms_eeg": 30,
-     "ketamine_rapid": 459,
-     "stimulants": 368,
-     "cannabis": 817,
-     "serotonin_pet": 17,
-     "plasticity": 173,
-     "preclinical_psychiatry": 490,
-     "eeg_dynamics": 362,
-     "info_theory_dynamics": 451,
-     "travelling_waves": 15,
-     "aperiodic_waveform": 80,
-     "comp_modelling": 8,
-     "dcm_wholebrain": 19,
-     "comp_psychiatry": 441,
-     "receptor_maps": 19,
-     "brain_body": 168
+     "psychedelic_imaging": 3,
+     "psychedelic_any": 152,
+     "tryptamine_comp_chem": 5,
+     "pet_methods": 9,
+     "brain_stimulation": 206,
+     "tms_eeg": 11,
+     "ketamine_rapid": 148,
+     "stimulants": 120,
+     "cannabis": 302,
+     "serotonin_pet": 2,
+     "plasticity": 58,
+     "preclinical_psychiatry": 143,
+     "eeg_dynamics": 112,
+     "info_theory_dynamics": 127,
+     "travelling_waves": 0,
+     "aperiodic_waveform": 22,
+     "comp_modelling": 1,
+     "dcm_wholebrain": 3,
+     "comp_psychiatry": 112,
+     "receptor_maps": 10,
+     "brain_body": 52
     },
     "cost_usd": 0.02100000000000001
    },
    "biorxiv": {
-    "hits": 955,
-    "seconds": 46.8,
+    "hits": 219,
+    "seconds": 14.5,
     "per_category": {
-     "neuroscience": 884,
-     "pharmacology_and_toxicology": 71
+     "neuroscience": 198,
+     "pharmacology_and_toxicology": 21
     },
-    "versions_skipped": 407,
+    "versions_skipped": 121,
     "query_errors": []
    },
    "medrxiv": {
-    "hits": 269,
-    "seconds": 5.4,
+    "hits": 68,
+    "seconds": 4.0,
     "per_category": {
-     "psychiatry_and_clinical_psychology": 75,
-     "neurology": 136,
-     "addiction_medicine": 6,
-     "radiology_and_imaging": 52
+     "psychiatry_and_clinical_psychology": 24,
+     "neurology": 29,
+     "addiction_medicine": 3,
+     "radiology_and_imaging": 12
     },
-    "versions_skipped": 73,
+    "versions_skipped": 23,
     "query_errors": []
    },
    "arxiv": {
     "hits": 0,
-    "seconds": 56.1,
+    "seconds": 85.7,
     "error": "FetchError: HTTP 429"
    }
   },
-  "raw_hits": 7694,
-  "after_merge": 6978,
+  "raw_hits": 3276,
+  "after_merge": 2730,
   "dropped": {
-   "already_shown": 86,
-   "errata": 37,
+   "already_shown": 10,
+   "errata": 12,
    "outside_window": 0,
-   "bulk_below_threshold": 849
+   "bulk_below_threshold": 215
   },
-  "scored_pool": 6006,
-  "selected": 100,
-  "tool_papers": 16,
-  "skipped_too_similar": 19,
-  "wider_candidates": 382,
+  "scored_pool": 2493,
+  "selected": 25,
+  "tool_papers": 4,
+  "skipped_too_similar": 2,
+  "wider_candidates": 262,
   "per_stream": {
-   "psychedelics": 40,
-   "neuroimaging": 16,
-   "neuropsychopharm": 16,
-   "bio_psychiatry": 12,
-   "neurodynamics": 8,
-   "brain_body": 8,
+   "psychedelics": 10,
+   "neuroimaging": 4,
+   "neuropsychopharm": 4,
+   "bio_psychiatry": 3,
+   "neurodynamics": 2,
+   "brain_body": 2,
    "wider": 0,
    "tools": 0
   },
-  "seconds": 375.1,
+  "seconds": 362.2,
   "claude_moves": {
    "in": [
-    "Psilocybin EEG complexity: registered amendment (PsiConnect secondary analysis)",
-    "Ketamine reverses chronic corticosterone-induced changes in dendritic spine morphology in ",
-    "SV2A PET imaging in Parkinson's disease and atypical parkinsonism: A systematic review of ",
-    "Optimal Recurrent Transcranial Magnetic Stimulation and Pharmacological Synergy for Refrac",
-    "Low-Threshold Intermittent Hypoxia Exacerbates LPS-Induced Depressive-Like Behaviors and C",
-    "The Effects of Methylphenidate on the EEG of Children with Attention-Deficit/Hyperactivity",
-    "Slow power-envelope associations among brain, heart, and gut signals during sleep: an expl",
-    "Mescaline enhances emotional empathy via 5-HT2A receptor activation.",
-    "Scn2a -deficient mice exhibit serotonergic dysfunction and altered behavioral responses to",
-    "Ketamine promotes strategic and efficient approach-avoidance conflict resolution.",
-    "Breath Counting to Breath Focus: Electroencephalography-Based Machine Learning Decoding of",
-    "Meditation-induced coherence and perennial aging.",
-    "Immediate transcranial magnetic stimulation-evoked potentials reveal short-latency intraco"
+    "Bandwidth-aware fusion of resting-state EEG and fMRI functional connectivity in cortical e",
+    "Psychedelic drugs for the treatment of depression",
+    "Causal evidence for cortico-striatal circuits underlying motor function in humans",
+    "Learning through experience: A mixed-methods investigation of psilocybin experiential ther",
+    "The anatomical response window for Psilocybin in Alzheimer's Disease: A 5-HT2A Receptor-to",
+    "Multimodal signal processing and explainable machine learning for differentiating psychoge"
    ],
    "out": [
-    "Ibogaine and 5-MeO-DMT Treatment in Mexico: Adverse Events, Suicidal Ideation, Mental Heal",
-    "Interfloor noise triggers sleep fragmentation and affective deficits via dysregulation of ",
-    "Predicting response to electroconvulsive therapy combined with antipsychotics in patients ",
-    "Preconditioning with Menaquinone-7 and Environmental Enrichment Produces Distinct Osteocal",
-    "Efficacy Evaluation of Repetitive Transcranial Magnetic Stimulation at Individual Frequenc",
-    "Cannabidiol attenuates iron-associated oxidative neurotoxicity in the human and mouse pref",
-    "Effects of 5-HT2A Receptor Activation on Oxycodone Demand after Short and Long Access Self",
-    "Mapping Endogenous Psychedelic Chemistry: Indolethylamine N -Methyltransferase (INMT) Loca",
-    "Practicing Focused Attention or Open Monitoring During Interoceptive Challenges: Seed-Base",
-    "Single-Cell Sequencing and Transcriptomics Integrated With the CellPhenoX Algorithm Uncove",
-    "3p-C-NETA: A Versatile Theranostic Chelator Platform Enabling Al18F- and 177Lu-Labeled SST",
-    "Immune alterations in recent-onset psychosis: a combined analysis using cerebrospinal flui",
-    "Interaction effects of nucleus basalis of Meynert atrophy and glymphatic dysfunction with "
+    "Autistic brain dynamics and responsivity to multi-target pharmaco-challenge with cannabidi",
+    "Resting-state functional connectivity in naturalistic psychedelic users",
+    "The well-tempered brain: A research programme on musical sequences and predictive temporal",
+    "MDMA-enhanced exposure sessions reverse PTSD-relevant helplessness in trauma-susceptible m",
+    "Deep brain stimulation artifacts in magnetoencephalography: characterization and suppressi",
+    "Past psychedelic use predicts divergent thinking."
    ]
   }
  },
  "buzz": {
-  "checked": 30,
-  "with_chatter": 6,
+  "checked": 25,
+  "with_chatter": 5,
   "errors": 0
  },
  "buzz_discover": {
   "calls": 40,
-  "candidates": 4,
-  "kept": 0
+  "candidates": 6,
+  "kept": 1
  },
  "wider": {
-  "journal_candidates": 300,
-  "discussed_links": 536,
-  "resolved": 12,
+  "journal_candidates": 192,
+  "discussed_links": 308,
+  "resolved": 6,
   "bsky_calls": 45,
   "bsky_errors": 0,
-  "life_science_candidates": 271,
-  "picked": 16
+  "life_science_candidates": 172,
+  "picked": 4
  },
  "trials": {
-  "registered": 10,
+  "registered": 2,
   "psychedelic": 0
  },
  "catchup": {
   "topics": [
-   "heartbeat evoked potential",
-   "whole-brain model serotonin",
-   "entropic brain psychedelics"
+   "DMT EEG",
+   "LSD fMRI connectivity",
+   "TMS-EEG cortical excitability"
   ],
-  "pool": 66
+  "pool": 38
  },
  "tools": {
-  "releases": 5,
+  "releases": 0,
   "learned_repos": [],
-  "joss": 1,
+  "joss": 0,
   "new_repos": 2,
   "errors": []
  },
@@ -303,28 +288,27 @@
   "watched": 50,
   "fetched": 48,
   "fetch_failed": [],
-  "changed": 3,
+  "changed": 7,
   "new": 2,
   "hidden_ineligible": 0,
   "ukri": 0
  },
  "llm": {
   "skipped": "no ANTHROPIC_API_KEY",
-  "items": 80,
+  "items": 44,
   "skipped_thin": 1
  },
  "cards": {
   "catchup": 2,
-  "conference": 3,
-  "paper": 116,
-  "tool_paper": 17,
-  "tool_release": 5,
+  "conference": 5,
+  "paper": 30,
+  "tool_paper": 4,
   "tool_repo": 2
  },
- "finished": "2026-11-30T06:37:51",
+ "finished": "2026-12-07T06:37:23",
  "health": [
   "paper sources unavailable: arxiv",
-  "europepmc was slow, so 37 lower-priority searches were skipped (PubMed and OpenAlex cover most of the same papers)"
+  "europepmc was slow, so 29 lower-priority searches were skipped (PubMed and OpenAlex cover most of the same papers)"
  ],
  "alerts": [
   "No Claude API key is set, so cards show scripted summaries. Add the PSYCHOPAL_2027 secret on GitHub."
@@ -332,13 +316,13 @@
  "claude": {
   "on": true,
   "cost_usd": 0.0,
-  "month_to_date_usd": 0.1996,
+  "month_to_date_usd": 0.0,
   "budget_usd": 1.0,
   "parts": {
    "llm": 0,
    "rerank": 0,
    "taste": 0
   },
-  "line": "cards: no ANTHROPIC_API_KEY · re-rank: no ANTHROPIC_API_KEY · taste: 0 marked cards (needs 10) · this run $0.000 · month $0.20 of $1.00"
+  "line": "cards: no ANTHROPIC_API_KEY · re-rank: no ANTHROPIC_API_KEY · taste: 0 marked cards (needs 10) · this run $0.000 · month $0.00 of $1.00"
  }
 }
