@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-14",
  "status": "fail",
  "result": "FAIL: no Claude API key reached the run (GitHub: add it as the secret PSYCHOPAL_2027 under Settings > Secrets and variables > Actions)."
 }
