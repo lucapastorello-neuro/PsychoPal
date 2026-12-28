@@ -5,6 +5,7 @@ import datetime as dt, os, subprocess, sys, types
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import pytest
 from psychopal import nudge
+from psychopal.common import load_yaml
 
 MON = dt.date(2026, 11, 23)                              # last week = 16-22 Nov 2026 (W47)
 W = lambda week, start, end: {"week": week, "start": start, "end": end}
@@ -21,7 +22,7 @@ def test_covered(weeks, done):
 
 def _site(*weeks):
     def get(url, **kw):
-        assert url == "https://alternativestates.github.io/PsychoPal/data/index.json"
+        assert url == load_yaml("settings.yaml")["site_url"].rstrip("/") + "/data/index.json"
         return types.SimpleNamespace(raise_for_status=lambda: None, json=lambda: {"weeks": list(weeks)})
     return get
 
