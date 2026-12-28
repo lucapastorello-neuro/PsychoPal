@@ -119,10 +119,10 @@
    "extracted": true
   },
   "conference:psychedelic-science": {
-   "hash": "84fb83d64b43",
-   "hash_week": "2026-W51",
+   "hash": "b858cb282617",
+   "hash_week": "2026-W52",
    "seen": "2026-12-28",
-   "card_id": "co-4d68ae947e",
+   "card_id": "co-c757bd84a7",
    "extracted": true
   },
   "conference:insight": {
@@ -206,10 +206,10 @@
    "extracted": true
   },
   "conference:bap": {
-   "hash": "57ce4f34b52f",
-   "hash_week": "2026-W48",
+   "hash": "a74bcc08cd0c",
+   "hash_week": "2026-W52",
    "seen": "2026-12-28",
-   "card_id": "co-c46c3fe1b0",
+   "card_id": "co-f7872815a9",
    "extracted": true
   },
   "conference:breaking-convention": {
@@ -235,11 +235,11 @@
    "status": "closed"
   },
   "conference:ccn": {
-   "hash": "eb2ea4270f57",
-   "hash_week": "2026-W51",
+   "hash": "a74bcc08cd0c",
+   "hash_week": "2026-W52",
    "seen": "2026-12-28",
    "deadline": "2027-02-04",
-   "card_id": "co-c8ded0657f",
+   "card_id": "co-f918115f00",
    "extracted": true
   },
   "conference:cosyne": {
@@ -323,11 +323,11 @@
    "extracted": true
   },
   "funding:sweep-rosetrees-trust-research-funding": {
-   "hash": "af6316588409",
-   "hash_week": "2026-W46",
+   "hash": "a74bcc08cd0c",
+   "hash_week": "2026-W52",
    "seen": "2026-12-28",
    "status": "unknown",
-   "card_id": "fu-0bd416fbe0",
+   "card_id": "fu-6dbe668584",
    "extracted": true
   },
   "conference:sweep-bna-festival-of-neuroscience": {
